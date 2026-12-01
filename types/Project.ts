@@ -21,5 +21,6 @@ export interface Project extends SanityBody {
     image: Image;
     summary: string;    
     linkToBuild: string;
+    linkToCode?: string;
     technologies: Skill[];
 }
