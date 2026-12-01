@@ -70,12 +70,20 @@ function Projects({projects}: Props) {
                     <div className='max-h-[100px] md:max-h-[150px] overflow-y-auto scrollbar-thin scrollbar-track-gray-400/20 scrollbar-thumb-[#f7ab0a]/80'>
                         <p className='text-[11px] sm:text-[14px] m-3 pb-3 text-left'>{project?.summary}</p>
                     </div>
-                    {project?.linkToBuild && (
-                        <div className='text-center'>
-                            <a href={project.linkToBuild} target='_blank' rel='noopener noreferrer'
-                               className='text-xs sm:text-sm text-[#F7AB0A] underline underline-offset-4 hover:opacity-80'>
-                                {project.linkToBuild.includes('github.com') ? 'View code on GitHub' : 'View project'}
-                            </a>
+                    {(project?.linkToBuild || project?.linkToCode) && (
+                        <div className='flex justify-center gap-4'>
+                            {project.linkToBuild && (
+                                <a href={project.linkToBuild} target='_blank' rel='noopener noreferrer'
+                                   className='text-xs sm:text-sm text-[#F7AB0A] underline underline-offset-4 hover:opacity-80'>
+                                    {project.linkToBuild.includes('github.com') ? 'View code on GitHub' : 'Live demo'}
+                                </a>
+                            )}
+                            {project.linkToCode && project.linkToCode !== project.linkToBuild && (
+                                <a href={project.linkToCode} target='_blank' rel='noopener noreferrer'
+                                   className='text-xs sm:text-sm text-[#F7AB0A] underline underline-offset-4 hover:opacity-80'>
+                                    View code on GitHub
+                                </a>
+                            )}
                         </div>
                     )}
                 </div>

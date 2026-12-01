@@ -35,6 +35,13 @@ const project = {
         {
             name: 'linkToBuild',
             title: 'LinkToBuild',
+            description: 'Main link: a live demo if there is one, otherwise the GitHub repo',
+            type: 'url',
+        },
+        {
+            name: 'linkToCode',
+            title: 'Link to code',
+            description: 'Optional GitHub link, shown next to the live demo link',
             type: 'url',
         },
     ]
