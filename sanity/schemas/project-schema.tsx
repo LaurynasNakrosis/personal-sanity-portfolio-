@@ -45,6 +45,18 @@ const project = {
             type: 'url',
         },
         {
+            name: 'linkToBuildLabel',
+            title: 'Main link label',
+            description: 'Optional text for the main link, e.g. "Frontend code". Leave empty for "Live demo" or "View code on GitHub"',
+            type: 'string',
+        },
+        {
+            name: 'linkToCodeLabel',
+            title: 'Code link label',
+            description: 'Optional text for the code link, e.g. "Backend code". Leave empty for "View code on GitHub"',
+            type: 'string',
+        },
+        {
             name: 'linkToCaseStudy',
             title: 'Link to case study',
             description: 'Optional page on this site, e.g. /case-studies/40-cakes',
