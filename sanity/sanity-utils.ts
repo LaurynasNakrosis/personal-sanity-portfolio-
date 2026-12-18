@@ -22,6 +22,7 @@ export async function getProjects(): Promise<Project[]>{
             summary,
             linkToBuild,
             linkToCode,
+            linkToCaseStudy,
             technologies[]->
         }`,
         {},

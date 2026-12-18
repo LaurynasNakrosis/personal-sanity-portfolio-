@@ -44,6 +44,12 @@ const project = {
             description: 'Optional GitHub link, shown next to the live demo link',
             type: 'url',
         },
+        {
+            name: 'linkToCaseStudy',
+            title: 'Link to case study',
+            description: 'Optional page on this site, e.g. /case-studies/40-cakes',
+            type: 'string',
+        },
     ]
 }
 
