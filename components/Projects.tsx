@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { Project } from '@/types/Project';
 import { urlFor } from '../sanity/config/client-config';
 import Image from 'next/image';
+import Link from 'next/link';
 import { ChevronRightIcon } from '@heroicons/react/24/outline';
 
 type Props = {
@@ -70,8 +71,14 @@ function Projects({projects}: Props) {
                     <div className='max-h-[100px] md:max-h-[150px] overflow-y-auto scrollbar-thin scrollbar-track-gray-400/20 scrollbar-thumb-[#f7ab0a]/80'>
                         <p className='text-[11px] sm:text-[14px] m-3 pb-3 text-left'>{project?.summary}</p>
                     </div>
-                    {(project?.linkToBuild || project?.linkToCode) && (
-                        <div className='flex justify-center gap-4'>
+                    {(project?.linkToBuild || project?.linkToCode || project?.linkToCaseStudy) ? (
+                        <div className='flex justify-center gap-4 flex-wrap'>
+                            {project.linkToCaseStudy && (
+                                <Link href={project.linkToCaseStudy}
+                                   className='text-xs sm:text-sm text-[#F7AB0A] underline underline-offset-4 hover:opacity-80'>
+                                    Read the case study
+                                </Link>
+                            )}
                             {project.linkToBuild && (
                                 <a href={project.linkToBuild} target='_blank' rel='noopener noreferrer'
                                    className='text-xs sm:text-sm text-[#F7AB0A] underline underline-offset-4 hover:opacity-80'>
@@ -85,6 +92,8 @@ function Projects({projects}: Props) {
                                 </a>
                             )}
                         </div>
+                    ) : (
+                        <p className='text-xs sm:text-sm text-gray-400'>Private project, code not public</p>
                     )}
                 </div>
                 </div>
