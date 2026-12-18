@@ -35,8 +35,8 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 
 export default function FortyCakesCaseStudy() {
   return (
-    <main className="relative z-10 min-h-screen bg-[rgb(36,36,36)] text-white">
-      <div className="max-w-3xl mx-auto px-6 py-16 space-y-12">
+    <main className="min-h-screen bg-[rgb(36,36,36)] text-white">
+      <div className="relative z-10 max-w-3xl mx-auto px-6 py-16 space-y-12">
         <Link href="/#projects" className="text-sm text-gray-400 hover:text-[#F7AB0A]">
           ← Back to projects
         </Link>
