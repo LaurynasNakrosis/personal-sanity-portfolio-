@@ -82,13 +82,13 @@ function Projects({projects}: Props) {
                             {project.linkToBuild && (
                                 <a href={project.linkToBuild} target='_blank' rel='noopener noreferrer'
                                    className='text-xs sm:text-sm text-[#F7AB0A] underline underline-offset-4 hover:opacity-80'>
-                                    {project.linkToBuild.includes('github.com') ? 'View code on GitHub' : 'Live demo'}
+                                    {project.linkToBuildLabel || (project.linkToBuild.includes('github.com') ? 'View code on GitHub' : 'Live demo')}
                                 </a>
                             )}
                             {project.linkToCode && project.linkToCode !== project.linkToBuild && (
                                 <a href={project.linkToCode} target='_blank' rel='noopener noreferrer'
                                    className='text-xs sm:text-sm text-[#F7AB0A] underline underline-offset-4 hover:opacity-80'>
-                                    View code on GitHub
+                                    {project.linkToCodeLabel || 'View code on GitHub'}
                                 </a>
                             )}
                         </div>
