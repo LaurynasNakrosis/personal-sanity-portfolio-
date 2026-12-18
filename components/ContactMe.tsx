@@ -25,7 +25,7 @@ function ContactMe({}: Props) {
   // Define the form submission handler
   const onSubmit: SubmitHandler<Inputs> = data => {
     // Construct the email link and open default email client
-    window.location.href = `mailto:laurynaskingston@outlook.com?subject=${data.subject}&body=Hi, my name is ${data.name}. ${data.message} (${data.email})`;
+    window.location.href = `mailto:laurynasnakrosis@gmail.com?subject=${data.subject}&body=Hi, my name is ${data.name}. ${data.message} (${data.email})`;
   };
   return (
     // Container for the Contact Me section
@@ -38,7 +38,7 @@ function ContactMe({}: Props) {
       <div className='flex flex-col space-y-1'>
         {/* Display the introductory message */}
         <h4 className='font-semibold text-center text-1xl sm:text-4xl '>
-          I have just what you need. <span>Lets Talk</span>
+          I have just what you need. <span>Let&apos;s talk.</span>
         </h4>
 
         <div className='space-y-2'>
@@ -50,7 +50,7 @@ function ContactMe({}: Props) {
 
           <div className='flex items-center space-x-4 sm:space-x-12 justify-center'>
             <EnvelopeIcon className='text-[#f7ab0a] h-5 w-5 sm:h-7 sm:w-7 animate-pulse'/>
-            <p className=' text-1xl sm:text-2xl'>Laurynaskingston@outlook.com</p>
+            <p className=' text-1xl sm:text-2xl'>laurynasnakrosis@gmail.com</p>
           </div>
 
           <div className='flex items-center space-x-4 sm:space-x-12 justify-center'>

@@ -12,6 +12,10 @@ type Props = {
   experience: Experience // Expects an Experience object as prop
 }
 
+// Format a date as e.g. "Oct 2023"
+const formatMonthYear = (date: string) =>
+  new Date(date).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })
+
 // Define the ExperienceCard component
 export default function ExperienceCard({ experience }: Props) {
   //console.log(experience); // Logging experience object to console for debugging
@@ -65,10 +69,10 @@ export default function ExperienceCard({ experience }: Props) {
 
         {/* Display start and end date */}
         <p className='uppercase text-gray-300 text-[11px] md:text-[14px] text-center'>
-          {new Date(experience.dateStarted).toDateString()} -{' '}
+          {formatMonthYear(experience.dateStarted)} –{' '}
           {experience.isCurrentlyWorkingHere
             ? 'Present'
-            : new Date(experience.dateEnded).toDateString()}
+            : formatMonthYear(experience.dateEnded)}
         </p>
 
         {/* Display summary points */}
